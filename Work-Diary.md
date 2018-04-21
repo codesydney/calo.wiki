@@ -1,1 +1,2 @@
-1. It appears you can only use workbench if you have a paid PA account <br/>
+1. I installed MySQL and Workbench on mac. <br/>
+2. /usr/local/mysql/bin/mysql -uroot -p to login to mysql. <br/>
