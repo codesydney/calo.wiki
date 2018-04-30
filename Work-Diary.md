@@ -4,3 +4,4 @@
 4. Asked Carlos to export Structure and Data as I do not have access. <br/>
 5. Run SET GLOBAL log_bin_trust_function_creators = 1; <br/>
 6. Commented sql_mode = NO_AUTO_CREATE_USER <br/>
+7. Encountered INSTALLMENT_AMOUNT_PENDING definition issue <br/>
