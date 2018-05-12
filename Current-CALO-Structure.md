@@ -20,3 +20,4 @@
 3. Courses
 ## 5. Receipts
 1. Receipt Details
+## 6. Activities(TBA)
