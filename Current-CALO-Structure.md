@@ -1,9 +1,9 @@
 # 1. Students
-##     1. Student Details
-##     2. Quotes*
-##     3. Courses*
-##     4. Installments
-##     5. Receipts*
+### ##     1. Student Details
+### ##     2. Quotes*
+### ##     3. Courses*
+### ##     4. Installments
+### ##     5. Receipts*
 # 2. Quotes
 ##     1. Quotes Details
 ##     2. Course 1
